@@ -1,4 +1,4 @@
-### The idea on an beermat
+### The idea on a beermat
 ![The idea](https://github.com/chs8691/DynamoDrivenOdometer/blob/master/Wiki/IMG_20140803_080237.jpg)
 
 ### Ingredients
