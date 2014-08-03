@@ -8,5 +8,5 @@
 * Android device with Bluetooth 4
 
 ### Description
-Powered by the bike's dynamo the RFDuino counts the wheel rotation. When the bike stopps, the distance will be stored on th SD Card, powered by the capacitor's energy. Via Bluetooth 4 the RFDuino connects to your Android device and pushs the actual distance periodically.
+Powered by the bike's dynamo, the RFDuino counts the wheel rotation. When the bike stopps, the distance will be stored on th SD Card. This will be powered by the capacitor's energy. When up, the RFDuino Board connects to Android device via Bluetooth 4. The app receive the actual distance periodically.
 
